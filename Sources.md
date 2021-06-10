@@ -1,4 +1,12 @@
-# Sources récupérées de Discord
+# Sources très "CLP" trouvées récemment tout bêtement dans Wikipedia en cherchant bien
+Comme c'est Wikipedia, il y a toujours des références à la fin, à consulter si nécessaire
+* le wikipédia de base: https://fr.wikipedia.org/wiki/Programmation_concurrente
+* plus détaillé en anglais: https://en.wikipedia.org/wiki/Concurrency_(computer_science)
+* *Acteurs*: https://fr.wikipedia.org/wiki/Mod%C3%A8le_d%27acteur ou https://en.wikipedia.org/wiki/Actor_model
+  (la version anglaise est très CLP, avec références à la sémantique computationnelle, etc.)
+* *Réseaux de Petri*: https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Petri
+
+# Sources anciennes récupérées de Discord
 
 ## Concurrence vs Parallélisme
 
