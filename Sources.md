@@ -2,9 +2,10 @@
 Comme c'est Wikipedia, il y a toujours des références à la fin, à consulter si nécessaire
 * le wikipédia de base: https://fr.wikipedia.org/wiki/Programmation_concurrente
 * plus détaillé en anglais: https://en.wikipedia.org/wiki/Concurrency_(computer_science)
-* *Acteurs*: https://fr.wikipedia.org/wiki/Mod%C3%A8le_d%27acteur ou https://en.wikipedia.org/wiki/Actor_model
+* **Acteurs**: https://fr.wikipedia.org/wiki/Mod%C3%A8le_d%27acteur ou https://en.wikipedia.org/wiki/Actor_model
   (la version anglaise est très CLP, avec références à la sémantique computationnelle, etc.)
-* *Réseaux de Petri*: https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Petri
+* **Réseaux de Petri**: https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Petri
+* **Algèbre de processus**: https://en.wikipedia.org/wiki/Process_calculus
 
 # Sources anciennes récupérées de Discord
 
