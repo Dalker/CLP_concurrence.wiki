@@ -1,3 +1,6 @@
+# En Algorithmique
+Cormen et al. P. 772 et après
+
 # Sources très "CLP" trouvées récemment tout bêtement dans Wikipedia en cherchant bien
 Comme c'est Wikipedia, il y a toujours des références à la fin, à consulter si nécessaire
 * le wikipédia de base: https://fr.wikipedia.org/wiki/Programmation_concurrente
