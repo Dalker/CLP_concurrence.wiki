@@ -9,6 +9,11 @@ Comme c'est Wikipedia, il y a toujours des références à la fin, à consulter 
 
 # Sources anciennes récupérées de Discord
 
+## Généralités
+
+* https://cs.lmu.edu/~ray/notes/introconcurrency/
+* https://www.executeprogram.com/courses/javascript-concurrency
+
 ## Concurrence vs Parallélisme
 
 https://medium.com/fintechexplained/advanced-python-concurrency-and-parallelism-82e378f26ced
