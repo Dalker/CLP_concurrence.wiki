@@ -34,7 +34,7 @@ https://medium.com/fintechexplained/advanced-python-concurrency-and-parallelism-
 * https://fr.wikipedia.org/wiki/Erlang_(langage) 
 * https://fr.m.wikipedia.org/wiki/Go_(langage)
 
-## "prof à voie haut perchée"
+## "prof à voix haut perchée"
 * https://pagesperso.lip6.fr/Fabrice.Kordon/index.php?N1=3&N2=1
 * chapitre 0: https://pagesperso.lip6.fr/Fabrice.Kordon/moocprc2017.php
 * Playlist ("mais je vais chercher ailleurs car il ne parle pas de futur!)
