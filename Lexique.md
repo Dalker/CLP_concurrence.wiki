@@ -11,7 +11,7 @@ Puisqu'il n'y a pas de changement de mémoire virtuelle, la commutation de conte
 Fonction ultra bas niveau, juste au dessus de la couche matérielle, optimisé par rapport au matériel utilisé dans chaque machine.
 
 ## Section critique:
-Partie d'un programme qui accède à une ressource critique, c'est-à-dire utilisés par plusieurs tâches s'exécutant en concurrence.
+Partie d'un programme qui accède à une ressource critique (variable, zone mémoire), c'est-à-dire utilisés par plusieurs tâches s'exécutant en concurrence.
 
 ## Mutex:
 Primitive pour empêcher des tâches d'accéder en même temps à une ressource, basée sur une **attente active** (boucle infinie) tant que la ressource est utilisée et souhaitée par une autre.
