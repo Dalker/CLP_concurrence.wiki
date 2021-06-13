@@ -48,4 +48,7 @@ Si des tâches de priorités différentes accèdent à des ressources partagées
 Ex: La tâche B (basse priorité) acquiert le mutex X. Un événement réveille la tâche A (haute priorité); A essaye d'obtenir le mutex mais il est encore acquis par la tâche B, la tâche A est donc mise en attente. 
 Solutions: analyse approfondie des programmes, chien de garde, etc.
 
+## Python: GIL
+Chaque processus Python est accompagné d'un interpréteur qui est protégé par un verrou global (GIL). Ainsi, les différents threads produits au sein d'un même processus ne peuvent pas s'exécuter simultanément. Pas de problème pour les problèmes asynchrones (I/O avec des temps de réponse longs) puisque dans ce cas, dès qu'une requête I/O est lancée, le thread se met en attente et laisse les autres s'exécuter. Par contre, les threads qui utilisent de manière prolongée le CPU (calcul intense) ne se mettent pas en attente et veulent rester collés au CPU (CPU bound). L'ordonnanceur doit donc les arracher de force au CPU pour laisser la place aux autres threads et le calcul n'est pas optimisé, au contraire. Voilà pourquoi il faut utiliser du multi processus et non pas du multi thread avec Python pour optimiser les tâches avec beaucoup de temps de calcul.
+
 
