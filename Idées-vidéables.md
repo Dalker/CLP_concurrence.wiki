@@ -8,3 +8,4 @@
 ## métaphores simples (concurrence hors-informatique)
 * rails de train (un train doit attendre qu'un autre passe avant d'utiliser le même rail, mais cela peut être "schedulé" à l'avance) 
 * personnes faisant la queue pour acheter des billets de concert: plusieurs guichets en parallèle, nombre de billets disponibles limité
+* ...
