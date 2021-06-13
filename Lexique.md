@@ -16,7 +16,10 @@ Partie d'un programme qui accède à une ressource critique (variable, zone mém
 ## Mutex:
 Primitive pour empêcher des tâches d'accéder en même temps à une ressource, basée sur une **attente active** (boucle infinie) tant que la ressource est utilisée et souhaitée par une autre.
 
-## Ordonnanceur:
+## Ordonnanceur (scheduler):
+Dans le noyau de l'OS, son rôle est de partager le temps du (des) coeurs pour les attribuer à telle ou telle tâche.
+C'est une partie essentielle de l'OS car un mauvaise gestion du temps de CPU ruinerait les performances de la machine.
+Chaque changement de contexte est coûteux en temps car il faut sauvegarder la pile du process A, charger la pile de B puis restaurer l'état du coeur (registres).
 
 
 ## Sémaphore:
@@ -26,13 +29,14 @@ Primitive pour empêcher des tâches d'accéder en même temps à une ressource,
 
 
 ## Famine:
-
+Quand des ressources sont bloquées et un programme se retrouve au point mort.
 
 ## Interblocage (Deadlock):
 
 
 ## Situation de compétition:
-
+Deux tâches accèdent à une ressource partagée et des lectures et écritures se bousculent, ce qui résulte en des corruptions de données.
+Dans les cas réels, ceci se produit souvent de manière sporadique et provoque des bugs de manière aléatoire qui sont très difficiles à détecter et encore moins à corriger.
 
 ## Atomicité:
 Opérations d'une tâche qui s'exécutent entièrement sans pouvoir être interrompues avant la fin de leur déroulement.
