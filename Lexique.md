@@ -7,6 +7,9 @@ Unité d’exécution dite aussi unité de travail. Il s'agit d'un terme global 
 Deux processus sont totalement indépendants et isolés l'un de l'autre. Ils ne peuvent interagir qu'à travers une API fournie par le système. Les threads partagent une information sur l'état du processus, des zones de mémoires, ainsi que d'autres ressources. En fait, à part leur pile d’appel, et quelques rares exceptions, les threads partagent tout. 
 Puisqu'il n'y a pas de changement de mémoire virtuelle, la commutation de contexte entre deux threads est moins coûteuse en temps que la commutation de contexte entre deux processus.
 
+## Thread vs Coroutine
+Une coroutine est comme une sous-routine mais "détachée": l'appelant n'a pas besoin d'attendre le retour de l'appelé pour continuer, mais peut le consulter quand il en a besoin. Des coroutines peuvent "vivre" dans un même fil d'exécution (thread), ou pas.
+
 ## Primitive:
 Fonction ultra bas niveau, juste au dessus de la couche matérielle, optimisé par rapport au matériel utilisé dans chaque machine.
 
@@ -23,7 +26,6 @@ Chaque changement de contexte est coûteux en temps car il faut sauvegarder la p
 
 
 ## Sémaphore:
-
 
 ## Verrou:
 
