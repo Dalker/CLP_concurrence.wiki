@@ -6,8 +6,8 @@
 * Concurrence en Informatique
 - exemples fondamentaux: l'OS, toute application distribuée (par exemple un service web)
 - /threads/ et /processus/: I/O vs CPU
-- communication synchrone et asynchrone
-- nécessité de scheduler/interleaving et indéterminisme: pour être prouvé *correct*, un programme doit être correct pour tous les interleavings possibles
+- communication /synchrone/ et /asynchrone/
+- nécessité de /scheduler/, probable /interleaving/ et indéterminisme: pour être prouvé *correct*, un programme doit être correct pour tous les interleavings possibles
 - bout d'exemple de code bydonne introduisant l'exemple bydonne
 - problèmes de base: /famine/, /interblocage/ (deadlock) -> /sections critiques/ à protéger
 - solutions de base: /verrous/, /sémaphores/, /moniteurs/
