@@ -27,6 +27,8 @@ Chaque changement de contexte est coûteux en temps car il faut sauvegarder la p
 
 ## Verrou:
 
+## Moniteur:
+
 
 ## Interblocage (deadlock):
 L'interblocage se produit, par exemple, lorsqu'une tâche T1 ayant déjà acquis la ressource R1 demande l'accès à une ressource R2, pendant que la tâche T2, ayant déjà acquis la ressource R2, demande l'accès à la ressource R1. Chacun des deux tâches attend alors la libération de la ressource possédée par l'autre. La situation est donc bloquée.
