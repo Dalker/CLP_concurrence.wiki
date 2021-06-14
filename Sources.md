@@ -29,6 +29,7 @@ https://medium.com/fintechexplained/advanced-python-concurrency-and-parallelism-
 * https://docs.python.org/fr/3.9/library/concurrent.futures.html#module-concurrent.futures
 * Et ça pour le traitement plus "bas niveau" avec ces lock et compagnie:
   https://docs.python.org/fr/3.9/library/threading.html
+* implémentation du modèle STM en Python (abandonné?): https://doc.pypy.org/en/latest/stm.html
 
 ## Langages spécifiquement dédiés à la concurrence
 * https://fr.wikipedia.org/wiki/Erlang_(langage) 
