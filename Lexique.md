@@ -26,8 +26,12 @@ Chaque changement de contexte est coûteux en temps car il faut sauvegarder la p
 
 
 ## Sémaphore:
+Un sémaphore est une variable partagée par différents « acteurs », qui garantit que ceux-ci ne peuvent y accéder que de façon séquentielle à travers des opérations atomiques, et constitue la méthode utilisée couramment pour restreindre l'accès à des ressources partagées dans un environnement de programmation concurrente. Le sémaphore a été inventé par Edsger Dijkstra et utilisé pour la première fois dans le système d'exploitation THE Operating system.
+![Image de Semaphore](https://commons.wikimedia.org/wiki/File:Semaphore_SEM.png#/media/Fichier:Semaphore_SEM.png)
 
-## Verrou:
+
+## Verrou (lock, mutex):
+C'est un Semaphore avec 1 seule ressource, donc mutuellement exclusif.
 
 ## Moniteur:
 
