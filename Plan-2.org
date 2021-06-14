@@ -7,7 +7,7 @@
 * Modèle 2: état partagé avec transactions
  - idée venant des bases de donnée
   transactions pessimistes (avec verrous) ou optimistes (avec plusieurs tentatives)
-* mention du langage Clojure
+ - mention du langage Clojure
 * Est-ce une bonne idée d'avoir un état partagé?
  - les problèmes diminuent si l'état n'est que local (pas besoin de verrous!)
  - les problèmes diminuent si seul des immutables sont communiqués (pas besoin de transactions!)
