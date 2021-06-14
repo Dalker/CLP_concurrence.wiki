@@ -1,3 +1,6 @@
+# Concurrence représentée en UML
+https://www.omg.org/ocup-2/documents/concurrency_in_uml_version_2.6.pdf
+
 # Dualité processus/messages
 http://web.eecs.utk.edu/~mbeck/classes/Fall04-distrsys/LauerNeedhamDuality.pdf
 
