@@ -58,5 +58,9 @@ Solutions: analyse approfondie des programmes, chien de garde, etc.
 ## Python: GIL
 Chaque processus Python est accompagné d'un interpréteur qui est protégé par un verrou global (GIL). Ainsi, les différents threads produits au sein d'un même processus ne peuvent pas s'exécuter simultanément. Pas de problème pour les problèmes asynchrones (I/O avec des temps de réponse longs) puisque dans ce cas, dès qu'une requête I/O est lancée, le thread se met en attente et laisse les autres s'exécuter. Par contre, les threads qui utilisent de manière prolongée le CPU (calcul intense) ne se mettent pas en attente et veulent rester collés au CPU (CPU bound). L'ordonnanceur doit donc les arracher de force au CPU pour laisser la place aux autres threads et le calcul n'est pas optimisé, au contraire. Voilà pourquoi il faut utiliser du multi processus et non pas du multi thread avec Python pour optimiser les tâches avec beaucoup de temps de calcul.
 
-## futures, promises:
+## Futures, Promises:
 Des abstractions de plus haut niveau ont été développées afin de disposer de l'expressivité de la concurrence sans les inconvénients associés à l'usage des primitives de synchronisation de bas niveau.
+
+## Actor's Model
+Tout est acteur! Chaque acteur peut créer de nouveaux acteurs ainsi que des messages qu'il peut destiner à ses rejetons. Les messages sont transmis de manière asynchrone. 
+_Ils permettent de s'assurer que la compétition se passe sans corruption?_
