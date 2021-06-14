@@ -9,7 +9,7 @@
 - problèmes de base
 - solutions de base: verrous, sémaphores, moniteurs, (futures et promises)
 * Se débarasser de la mémoire partagée
-- 1. commits et "modèle 2"
+- 1. commits: on garde la mémoire partagée mais on la protège
 - 2. mémoire partagée: c'est mal => préférer les mémoires "localisées" et ne communiquer que par immuables
 - 3. Modèle avec Acteurs et Messages (un chouia plus détaillé que 1 et 4)
 - 4. la variante "événements avec boucle d'événements et callbacks"
