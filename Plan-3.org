@@ -1,0 +1,18 @@
+* Introduction: la concurrence hors de l'informatique
+- le cerveau
+- les rails pour les trains
+- la cuisine
+- les baguettes chinoises des philosophes?
+* Multi-threads et implémentation "naïve" ou "bas-niveau"
+- exemple 1: l'OS
+- threads et processus, c'est quoi, comment, communication, synchrone et asynchrone
+- problèmes de base
+- solutions de base: verrous, sémaphores, moniteurs
+* Transition
+- commits et "modèle 2"
+- mémoire partagée: c'est mal => préférer les mémoires "localisées" et ne communiquer que par immuables
+* Modèle 3: Acteurs et Messages
+- définir le modèle proprement mais pas trop détailler l'implémentation
+- mentionner la variante "événements avec boucle d'événements et callbacks"
+* Conclusion/Ouverture
+- les réseaux de neurone
