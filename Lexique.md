@@ -66,3 +66,8 @@ Des abstractions de plus haut niveau ont été développées afin de disposer de
 ## Actor's Model
 Tout est acteur! Chaque acteur peut créer de nouveaux acteurs ainsi que des messages qu'il peut destiner à ses rejetons. Les messages sont transmis de manière asynchrone. 
 _Ils permettent de s'assurer que la compétition se passe sans corruption?_
+
+## Réseau neuronal
+En imitant ce qu'on sait du fonctionnement du cerveau humain (pas grand-chose!), les réseaux neuronaux permettent de fabriquer des machines capables d'apprendre en se basant sur des exemples, donc en apprenant.
+Les neurones ont des entrées dont chaque valeur est multipliée par un poids. Une fonction de sommation de ces entrées permet d'obtenir une valeur qui sera couplée avec une fonction de seuil (dont le but est de s'écarter de la réaction linéaire). Cette sortie (discrète ou pas) sera alors renvoyée vers une couche suivante de neurones, etc.
+La première couche est la couche d'entrée, la dernière la couche de sortie. Les couches intermédiaires sont les couches cachées.
