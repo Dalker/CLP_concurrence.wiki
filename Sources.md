@@ -1,3 +1,6 @@
+# Travail de diplôme (très complet)
+https://berb.github.io/diploma-thesis/original/
+
 # En Algorithmique
 Cormen et al. P. 772 et après
 
