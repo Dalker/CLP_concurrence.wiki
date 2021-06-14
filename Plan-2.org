@@ -1,8 +1,10 @@
-# La concurrence, c'est quoi et à quoi ça sert?
-# Modèle 1: fils d'exécution avec mémoire partagée
-## problème du dîner des philosophes, famine et interblocages
-## verrous, sémaphores (Dijkstra 1964), conditionelles et moniteurs (Hoare 1974)
-# Modèle 2: état partagé avec transactions
+(très basé sur berb)
+
+* La concurrence, c'est quoi et à quoi ça sert?
+* Modèle 1: fils d'exécution avec mémoire partagée
+# problème du dîner des philosophes, famine et interblocages
+# verrous, sémaphores (Dijkstra 1964), conditionelles et moniteurs (Hoare 1974)
+* Modèle 2: état partagé avec transactions
 ## idée venant des bases de donnée
 ## transactions pessimistes (avec verrous) ou optimistes (avec plusieurs tentatives)
 ## mention du langage Clojure
