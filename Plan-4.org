@@ -3,7 +3,7 @@
 - les rails pour les trains
 - la cuisine
 - les baguettes chinoises des philosophes?
-* Concurrence basée sur _fils d'exécution_ et _état partagé-
+* Concurrence basée sur /fils d'exécution/ et /état partagé/
 - exemples fondamentaux: l'OS, toute application distribuée (par exemple un service web)
 - threads et processus: I/O vs CPU
 - communication synchrone et asynchrone
