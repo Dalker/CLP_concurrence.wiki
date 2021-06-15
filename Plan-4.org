@@ -8,12 +8,12 @@
 - /threads/ et /processus/: I/O vs CPU
 - communication /synchrone/ et /asynchrone/
 - nécessité de /scheduler/, probable /interleaving/ et indéterminisme: pour être prouvé *correct*, un programme doit être correct pour tous les interleavings possibles
-- bout d'exemple de code éventuel
+- bout d'exemple de code éventuel (Java ou Python)
 - problèmes de base: /famine/, /interblocage/ (deadlock) -> /sections critiques/ à protéger
 - solutions de base: /verrous/, /sémaphores/, /moniteurs/
-- bout d'exemple de code éventuel
+- bout d'exemple de code éventuel (Java ou Python)
 - solutions plus "haut-niveau": /futures/ et /promises/
-- bout d'exemple de code éventuel
+- bout d'exemple de code éventuel (Java ou Python)
 * Se débarasser de la /mémoire partagée/: autres paradigmes concurrents
 - /commits/: on garde la mémoire partagée mais on la protège -> langage *Clojure*
 - /coroutines/ ou "goroutines": sous-routines non-bloquantes -> langage *Go*
