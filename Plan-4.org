@@ -20,7 +20,7 @@
 - 2. Modèle des Acteurs de Hewitt (/acteurs/ et /messages/ - un chouia plus détaillé) ->  langage *Erlang*, Akka.Actors de Scala
 - 3. Paradigme "événements avec boucle d'événements et callbacks" <- zapable ou réductible à sa plus simple expression
 * Langages pour modéliser la concurrence
-- langage visuel: UML -> diagrammes d'activité, diagrammes d'état, ...
+- langage visuel: Réseaux de Petri, UML -> diagrammes d'activité, diagrammes d'état, ...
 - langages formels: les "processus calculi": CSP, \pi-calculus
 * Conclusion/Ouverture
 - les réseaux de neurone
