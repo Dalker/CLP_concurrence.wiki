@@ -15,11 +15,11 @@
 - solutions plus "haut-niveau": /futures/ et /promises/
 - bout d'exemple de code avec un de ces machins
 * Se débarasser de la /mémoire partagée/: autres paradigmes concurrents
-- 1. commits: on garde la mémoire partagée mais on la protège -> langage *Clojure*
-- coroutines ou "goroutines" -> langage *Go*
-- mémoire partagée: c'est mal => préférer les mémoires "localisées" et ne communiquer que par immuables - on remplace alors la mémoire partagée (communication directe) par des messages (communication indirecte)
-- 2. Modèle des Acteurs de Hewitt (/acteurs/ et /messages/ - un chouia plus détaillé) ->  langage *Erlang*, Akka.Actors de *Scala*
-- 3. Paradigme "événements avec boucle d'événements et callbacks" <- zapable ou réductible à sa plus simple expression
+- /commits/: on garde la mémoire partagée mais on la protège -> langage *Clojure*
+- /coroutines/ ou "goroutines": sous-routines non-bloquantes -> langage *Go*
+- la mémoire partagée: c'est mal => préférer les mémoires "localisées" et ne communiquer que par immuables - on remplace alors la mémoire partagée (communication directe) par des messages (communication indirecte)
+** Modèle des Acteurs de Hewitt (/acteurs/ et /messages/ - un chouia plus détaillé) ->  langage *Erlang*, Akka.Actors de *Scala*
+- Paradigme "événements avec boucle d'événements et callbacks" <- zapable ou réductible à sa plus simple expression
 * Langages pour modéliser la concurrence
 - langage visuel: Réseaux de Petri, UML -> diagrammes d'activité, diagrammes d'état, ...
 - langages formels: les "process calculi": CSP, \pi-calculus
