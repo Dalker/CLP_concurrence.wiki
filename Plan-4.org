@@ -17,7 +17,10 @@
 * Se débarasser de la /mémoire partagée/: autres paradigmes concurrents
 - 1. commits: on garde la mémoire partagée mais on la protège -> langage *Clojure*
 - mémoire partagée: c'est mal => préférer les mémoires "localisées" et ne communiquer que par immuables - on remplace alors la mémoire partagée (communication directe) par des messages (communication indirecte)
-- 2. Modèle des Acteurs de Hewitt (/acteurs/ et /messages/ - un chouia plus détaillé) -> CSP, \pi-calculus , langage *Erlang*
+- 2. Modèle des Acteurs de Hewitt (/acteurs/ et /messages/ - un chouia plus détaillé) ->  langage *Erlang*, Akka.Actors de Scala
 - 3. Paradigme "événements avec boucle d'événements et callbacks" <- zapable ou réductible à sa plus simple expression
+* langages pour modéliser la concurrence
+- langage visuel: UML -> diagrammes d'activité, diagrammes d'état, ...
+- langages formels: les "processus calculi": CSP, \pi-calculus
 * Conclusion/Ouverture
 - les réseaux de neurone
