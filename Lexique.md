@@ -32,9 +32,13 @@ Un sémaphore est une variable partagée par différents « acteurs », qui gara
 
 ## Verrou (lock, mutex):
 C'est un Semaphore avec 1 seule ressource, donc mutuellement exclusif.
+Il dispose de deux primitives: _acquire_ qui ferme le verrou et _release_ qui l'ouvre. Une tâche qui lance _acquire_ est bloquée si le verrou est déjà fermé. Ceci sera le cas tant qu'un _release_ n'a pas été lancé.
 
-## Moniteur:
-
+## Moniteurs
+Hoare et Brinch-Hansen ont inventé le moniteur pour gérer les ressources partagées.
+C'est un verrou avec la possibilité de définir des conditions. Chaque condition permet de gérer une file d'attente de processus souhaitant accéder à une ressource ou à un état particulier. Hoare a montré l'équivalence avec un Sémaphore.
+Les moniteurs sont implémentés dans de nombreux langages, par exemple dans Java avec _Wait_ et _Notify_ ou dans Python (objet _Condition_).
+[Ici](https://en.wikipedia.org/wiki/Concurrent_Pascal), on trouve un exemple dans Concurrent Pascal, langage créé à partir de Pascal par Brinch-Hansen.
 
 ## Interblocage (deadlock):
 L'interblocage se produit, par exemple, lorsqu'une tâche T1 ayant déjà acquis la ressource R1 demande l'accès à une ressource R2, pendant que la tâche T2, ayant déjà acquis la ressource R2, demande l'accès à la ressource R1. Chacun des deux tâches attend alors la libération de la ressource possédée par l'autre. La situation est donc bloquée.
