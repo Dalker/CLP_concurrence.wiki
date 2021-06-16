@@ -16,23 +16,21 @@ Fonction ultra bas niveau, juste au dessus de la couche matérielle, optimisé p
 ## Section critique:
 Partie d'un programme qui accède à une ressource critique (variable, zone mémoire), c'est-à-dire utilisés par plusieurs tâches s'exécutant en concurrence.
 
+## Verrou (lock):
+Il dispose de deux primitives: _acquire_ qui ferme le verrou et _release_ qui l'ouvre. Une tâche qui exécute _acquire_ est bloquée si le verrou est déjà fermé. Ceci sera le cas tant qu'un _release_ n'a pas été exécuté par la tâche ayant acquis le verrou quand celui-ci était ouvert.
+
 ## Mutex:
 Primitive pour empêcher des tâches d'accéder en même temps à une ressource, basée sur une **attente active** (boucle infinie) tant que la ressource est utilisée et souhaitée par une autre.
 
-## Ordonnanceur (scheduler):
-Dans le noyau de l'OS, son rôle est de partager le temps du (des) coeurs pour les attribuer à telle ou telle tâche.
-C'est une partie essentielle de l'OS car un mauvaise gestion du temps de CPU ruinerait les performances de la machine.
-Chaque changement de contexte est coûteux en temps car il faut sauvegarder la pile du process A, charger la pile de B puis restaurer l'état du coeur (registres).
-
-
 ## Sémaphore:
-Un sémaphore est une variable partagée par différents « acteurs », qui garantit que ceux-ci ne peuvent y accéder que de façon séquentielle à travers des opérations atomiques, et constitue la méthode utilisée couramment pour restreindre l'accès à des ressources partagées dans un environnement de programmation concurrente. Le sémaphore a été inventé par Edsger Dijkstra et utilisé pour la première fois dans le système d'exploitation THE Operating system.
+Un Sémaphore est une structure permettant à un certain nombre de tâches d'accéder à une ressource. 
+Le sémaphore contient un compteur qui compte le nombre de tâches accédant à la ressource. Le nombre maximal de places disponibles est défini à l'initialisation du sémaphore.
+LEs tâches accèdent à la ressource critique à l'aide de la primitive _P_. Celle-ci bloque la tâche si le compteur a déjà atteint sa valeur max ou sinon, elle lui  donne l'accès à la tâche et incrémente le compteur.
+Une tâche ayant terminé son accès à la ressource critique exécute l'autre primitive _V_. Ceci déclenche une notification auprès des éventuelles tâches bloquées et décrémente le compteur. 
+Un Mutex est un Semaphore binaire (nb max = 1), donc mutuellement exclusif.
+Le sémaphore a été inventé par Edsger Dijkstra et utilisé pour la première fois dans le système d'exploitation THE Operating system.
 ![Image de Semaphore](https://commons.wikimedia.org/wiki/File:Semaphore_SEM.png#/media/Fichier:Semaphore_SEM.png)
 
-
-## Verrou (lock, mutex):
-C'est un Semaphore avec 1 seule ressource, donc mutuellement exclusif.
-Il dispose de deux primitives: _acquire_ qui ferme le verrou et _release_ qui l'ouvre. Une tâche qui lance _acquire_ est bloquée si le verrou est déjà fermé. Ceci sera le cas tant qu'un _release_ n'a pas été lancé.
 
 ## Moniteurs
 Hoare et Brinch-Hansen ont inventé le moniteur pour gérer les ressources partagées.
@@ -70,6 +68,12 @@ Chaque processus Python est accompagné d'un interpréteur qui est protégé par
 
 ## Futures, Promises:
 Des abstractions de plus haut niveau ont été développées afin de disposer de l'expressivité de la concurrence sans les inconvénients associés à l'usage des primitives de synchronisation de bas niveau.
+
+## Ordonnanceur (scheduler):
+Dans le noyau de l'OS, son rôle est de partager le temps du (des) coeurs pour les attribuer à telle ou telle tâche.
+C'est une partie essentielle de l'OS car un mauvaise gestion du temps de CPU ruinerait les performances de la machine.
+Chaque changement de contexte est coûteux en temps car il faut sauvegarder la pile du process A, charger la pile de B puis restaurer l'état du coeur (registres).
+
 
 ## Actor's Model
 Tout est acteur! Chaque acteur peut créer de nouveaux acteurs ainsi que des messages qu'il peut destiner à ses rejetons. Les messages sont transmis de manière asynchrone. 
