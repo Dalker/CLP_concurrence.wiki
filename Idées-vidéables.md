@@ -15,6 +15,8 @@
 
 ## les vraies représentations de la concurrence
 À un moment il faudrait quand même montrer les représentations graphiques et autres réellement utilisées pour modéliser les systèmes concurrents, par exemple:
+
+## problème d'arrêt concernant le projet qui est déjà en retard
 * réseau de Petri: https://fr.wikipedia.org/wiki/R%C3%A9seau_de_Petri
 * certains diagrammes UML (activité, interaction, ...)
 * le $\pi$-calculus: https://en.wikipedia.org/wiki/%CE%A0-calculus
