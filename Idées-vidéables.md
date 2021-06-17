@@ -19,3 +19,6 @@
 * certains diagrammes UML (activité, interaction, ...)
 * le $\pi$-calculus: https://en.wikipedia.org/wiki/%CE%A0-calculus
 * ...
+
+## interruption
+vers le début, quand JCB parle de trucs simples, DAK interrompt avec le modèle d'acteur (modèle concurrent) pour se faire dire que la présentation est séquentielle, désolé
