@@ -57,3 +57,6 @@ petite séquence vidéo avec le programme sans verrou qui voit les données corr
 
 Python et son GIL nous empêche de corruptionner des données partagées...
 https://drive.google.com/file/d/1JVJ7Ybyam5DHuzSx-lBI_qnS26fkGWkM/view?usp=sharing
+
+## Concepts généraux, non déterminisme
+http://hameur.perso.univ-pau.fr/Cours/Para/Conc.pdf
