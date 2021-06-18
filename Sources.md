@@ -1,3 +1,6 @@
+# Moniteur (Hoare)
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.91.3720&rep=rep1&type=pdf
+
 # Concurrence représentée en UML
 https://www.omg.org/ocup-2/documents/concurrency_in_uml_version_2.6.pdf
 
@@ -55,7 +58,7 @@ https://code.activestate.com/recipes/84317/
 petite séquence vidéo avec le programme sans verrou qui voit les données corruptes puis avec le verrou, ça corrige le problème.
 (Java) https://drive.google.com/file/d/1Vdr6SUTpHQuxvP_gm_GJJMiDa_zFNrHG/view?usp=sharing
 
-Python et son GIL nous empêche de corruptionner des données partagées...
+## Python et son GIL nous empêche de corruptionner des données partagées...
 https://drive.google.com/file/d/1JVJ7Ybyam5DHuzSx-lBI_qnS26fkGWkM/view?usp=sharing
 
 ## Concepts généraux, non déterminisme
