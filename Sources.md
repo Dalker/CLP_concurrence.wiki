@@ -63,3 +63,7 @@ https://drive.google.com/file/d/1JVJ7Ybyam5DHuzSx-lBI_qnS26fkGWkM/view?usp=shari
 
 ## Concepts généraux, non déterminisme
 http://hameur.perso.univ-pau.fr/Cours/Para/Conc.pdf
+
+# Conclusion
+## IBM et ses neurons
+https://www.research.ibm.com/articles/brain-chip.shtml
