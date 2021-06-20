@@ -64,7 +64,8 @@ https://drive.google.com/file/d/1JVJ7Ybyam5DHuzSx-lBI_qnS26fkGWkM/view?usp=shari
 ## Concepts généraux, non déterminisme
 http://hameur.perso.univ-pau.fr/Cours/Para/Conc.pdf
 
-# Conclusion
+# Conclusion et ses neurones
+
 ## IBM et ses neurons
 https://www.research.ibm.com/articles/brain-chip.shtml
 
@@ -72,3 +73,6 @@ https://www.research.ibm.com/articles/brain-chip.shtml
 https://www.zurich.ibm.com/sto/memory/
 ![réseau neuronal en couches](https://1.cms.s81c.com/sites/default/files/2021-01-06/ICLH_Diagram_Batch_01_03-DeepNeuralNetwork-WHITEBG.png)
 
+## Les neurones font de la musique:
+https://www.ibm.com/blogs/research/2015/09/mimicking-neurons-with-math/
+https://www.youtube.com/watch?v=x_OlosGwKFg&t=1s
