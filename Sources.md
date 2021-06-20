@@ -6,6 +6,7 @@ https://www.omg.org/ocup-2/documents/concurrency_in_uml_version_2.6.pdf
 
 # Dualité processus/messages
 http://web.eecs.utk.edu/~mbeck/classes/Fall04-distrsys/LauerNeedhamDuality.pdf
+https://blog.acolyer.org/2014/12/08/on-the-duality-of-operating-system-structures/
 
 # Travail de diplôme (très complet)
 https://berb.github.io/diploma-thesis/original/
