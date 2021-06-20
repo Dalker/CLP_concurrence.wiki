@@ -76,3 +76,6 @@ https://www.zurich.ibm.com/sto/memory/
 ## Les neurones font de la musique:
 https://www.ibm.com/blogs/research/2015/09/mimicking-neurons-with-math/
 https://www.youtube.com/watch?v=x_OlosGwKFg&t=1s
+
+## Son schéma
+![](https://images.techhive.com/images/article/2016/08/screen-shot-2016-07-29-at-9.38.30-am-100675049-orig.png)
