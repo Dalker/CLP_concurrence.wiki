@@ -67,3 +67,8 @@ http://hameur.perso.univ-pau.fr/Cours/Para/Conc.pdf
 # Conclusion
 ## IBM et ses neurons
 https://www.research.ibm.com/articles/brain-chip.shtml
+
+## IBM et Zurich
+https://www.zurich.ibm.com/sto/memory/
+![réseau neuronal en couches](https://1.cms.s81c.com/sites/default/files/2021-01-06/ICLH_Diagram_Batch_01_03-DeepNeuralNetwork-WHITEBG.png)
+
