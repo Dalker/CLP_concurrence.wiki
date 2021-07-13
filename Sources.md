@@ -1,6 +1,7 @@
 # Sources prof
 Combien de lignes de codes pour...
 https://www.visualcapitalist.com/millions-lines-of-code/
+
 Sûreté de fonctionnement des systèmes informatiques de JC Laprie:
 https://fr.wikipedia.org/wiki/Jean-Claude_Laprie
 
